@@ -47,3 +47,4 @@ ADR（Architecture Decision Record）：
     LangGraph_swam: 去中心化网络拓扑结构智能体，多个平级智能体协作
     LangGraph_supervisor: 集中监督式智能体，一个主智能体+多个子智能体
     deepAgents: harness
+    deer-flow: harness
